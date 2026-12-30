@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Ahmed Attia (MrLimbo): Offensive Security, AI Red Teaming">
+  <style>
+    text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; }
+    .n { font-size: 104px; font-weight: 700; letter-spacing: 6px; }
+    .r { animation: r 5s steps(1) infinite; }
+    .c { animation: c 5s steps(1) infinite; }
+    @keyframes r { 0%,100% { transform: translate(-4px,0) } 90% { transform: translate(-12px,3px) } 93% { transform: translate(6px,-2px) } 96% { transform: translate(-4px,0) } }
+    @keyframes c { 0%,100% { transform: translate(4px,0) } 90% { transform: translate(12px,-3px) } 93% { transform: translate(-6px,2px) } 96% { transform: translate(4px,0) } }
+    @media (prefers-reduced-motion: reduce) { .r, .c { animation: none } .r { transform: translate(-4px,0) } .c { transform: translate(4px,0) } }
+  </style>
+  <defs>
+    <radialGradient id="a" cx="0" cy=".5" r=".6"><stop offset="0" stop-color="#ff2b4a" stop-opacity=".38"/><stop offset="1" stop-color="#ff2b4a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b" cx="1" cy=".5" r=".6"><stop offset="0" stop-color="#19e3f0" stop-opacity=".32"/><stop offset="1" stop-color="#19e3f0" stop-opacity="0"/></radialGradient>
+    <pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".35"/></pattern>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="#090b10"/>
+  <rect width="1200" height="300" rx="14" fill="url(#a)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#b)"/>
+  <g fill="#ff2b4a" opacity=".75"><rect x="60" y="62" width="120" height="3"/><rect x="120" y="104" width="64" height="2"/><rect x="40" y="188" width="150" height="2"/><rect x="96" y="226" width="80" height="4"/></g>
+  <g fill="#19e3f0" opacity=".75"><rect x="1010" y="56" width="90" height="2"/><rect x="1040" y="96" width="120" height="4"/><rect x="1016" y="176" width="70" height="2"/><rect x="1000" y="232" width="150" height="3"/></g>
+  <g text-anchor="middle">
+    <text class="n r" x="600" y="160" fill="#ff2b4a" opacity=".85">MrLimbo</text>
+    <text class="n c" x="600" y="160" fill="#19e3f0" opacity=".85">MrLimbo</text>
+    <text class="n" x="600" y="160" fill="#f5f7fa">MrLimbo</text>
+    <text x="600" y="218" font-size="28" fill="#c3cad5">Offensive Security · AI Red Teaming</text>
+  </g>
+  <rect width="1200" height="300" rx="14" fill="url(#s)"/>
+</svg>
