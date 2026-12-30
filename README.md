@@ -11,7 +11,9 @@ Offensive security researcher, instructor and content creator. I hunt bugs, teac
 
 ### Background
 
-HTB CWEE · Certified CyberDefender Level 1 · Bug bounty since 2017 · 75K+ YouTube subscribers
+- HTB CWEE, bug bounty since 2017
+- YouTube: 80K subscribers and 7M views
+- Previously at [Nakerah](https://nakerah.net/community/resources/authors/ahmed-attia.873/): wrote Arabic articles on web security and AI, and built [Nakerah-lab](https://github.com/Limbo0x01/Nakerah-lab-v1)
 
 ### Find me
 
